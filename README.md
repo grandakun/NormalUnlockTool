@@ -4,7 +4,7 @@
 
 **版本**: v1.2.0
 
-**作者**: xiaota
+**作者**: grandakun
 
 **运行环境**: Autodesk Maya (Python)
 
